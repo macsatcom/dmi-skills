@@ -30,7 +30,7 @@ claude
 Inside the Claude Code session:
 
 ```
-/plugin marketplace add ksn/dmi-skills
+/plugin marketplace add macsatcom/dmi-skills
 /plugin install dmi-skills@dmi-open-data
 /reload-plugins
 ```
