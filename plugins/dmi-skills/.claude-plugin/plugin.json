@@ -1,0 +1,9 @@
+{
+  "name": "dmi-skills",
+  "description": "Adds skills for the Danish Meteorological Institute (DMI) Open Data APIs: meteorological observations, oceanographic observations, lightning data, climate data, radar data, and forecast data (STAC and EDR).",
+  "version": "1.0.0",
+  "author": {
+    "name": "DMI Skills Project"
+  },
+  "homepage": "https://github.com/ksn/dmi-skills"
+}

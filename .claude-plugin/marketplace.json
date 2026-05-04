@@ -1,0 +1,15 @@
+{
+  "name": "dmi-open-data",
+  "description": "Skills for the Danish Meteorological Institute (DMI) Open Data APIs — meteorological observations, oceanography, lightning, climate data, radar, and forecast data.",
+  "owner": {
+    "name": "DMI Skills Project"
+  },
+  "plugins": [
+    {
+      "name": "dmi-skills",
+      "source": "./plugins/dmi-skills",
+      "description": "DMI Open Data API skills for Claude Code and opencode",
+      "version": "1.0.0"
+    }
+  ]
+}
